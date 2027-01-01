@@ -1,4 +1,4 @@
-const V='dh-ef0977575b';
+const V='dh-2fe093fce0';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('dh-')&&n!==V).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 /* siden hentes ny når nettet er der, bildene fra lageret. Uten nett brukes siste utgave */
