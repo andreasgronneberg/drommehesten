@@ -9,4 +9,5 @@ Opptakene er klippet i enkeltslag, filtrert og endret i hastighet.
 Alle de andre lydene er CC0 (fri bruk), hentet via Sound Pack for Minetest (AntumDeluge) og ESC-50 (K. J. Piczak):
 Vrinsk: foxen10. Prust: madklown og 0_ciz. Mynt: greenvwbeetle. Hund: ivolipa og esperri. Valp: moffet.
 Fugler: Jc Guan, dwareing og urupin. Publikum: snakebarney og AlaskaRobotics. Katt: philsapphire, peridactyloptrix og tuberatanka.
-Hane: cocoricosound. Regn og vind: klangfabrik. Treslag: Sheyvan og Versilian Studios.
+Hane: cocoricosound. Bil: jackthemurray. Bilhorn: 15HPanska_Ruttner_Jan og toiletrolltube. Sykkelbjelle: AntumDeluge. Bildør: LampEight.
+Latter: sagetyrtle, Eneasz, morningfrost og caculo. Skritt: soundmary. Regn og vind: klangfabrik. Treslag: Sheyvan og Versilian Studios.
