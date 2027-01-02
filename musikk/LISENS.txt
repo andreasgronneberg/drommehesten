@@ -1,1 +1,12 @@
 Musikken er laget til Drømmehesten, og satt sammen av opptak fra VSCO 2 Community Edition og Versilian Community Sample Library (Versilian Studios), begge CC0 1.0.
+
+LYDER
+
+Hovslag: «gallop» av Alan McKinney (alanmcki), freesound.org, Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+Opptakene er klippet i enkeltslag, filtrert og endret i hastighet.
+
+Alle de andre lydene er CC0 (fri bruk), hentet via Sound Pack for Minetest (AntumDeluge) og ESC-50 (K. J. Piczak):
+Vrinsk: foxen10. Prust: madklown og 0_ciz. Mynt: greenvwbeetle. Hund: ivolipa og esperri. Valp: moffet.
+Fugler: Jc Guan, dwareing og urupin. Publikum: snakebarney og AlaskaRobotics. Katt: philsapphire, peridactyloptrix og tuberatanka.
+Hane: cocoricosound. Regn og vind: klangfabrik. Treslag: Sheyvan og Versilian Studios.
